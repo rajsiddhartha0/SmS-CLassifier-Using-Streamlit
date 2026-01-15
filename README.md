@@ -12,13 +12,13 @@ In this project we are using
 
 The machine learning model is based on Naive Bayes (gaussian, multinomial, Bernoulli)
 we also check the performance of all the following models in the model making process
-    - LogisticRegression
-    - SVC
-    - DecisionTreeClassifier
-    - KNeighborsClassifier
-    - RandomForestClassifier
-    - AdaBoostClassifier
-    - BaggingClassifier
-    - ExtraTreesClassifier
-    - GradientBoostingClassifier
-    - XGBClassifier
+ - LogisticRegression
+ - SVC
+ - DecisionTreeClassifier
+ - KNeighborsClassifier
+ - RandomForestClassifier
+ - AdaBoostClassifier
+ - BaggingClassifier
+ - ExtraTreesClassifier
+ - GradientBoostingClassifier
+ - XGBClassifier
